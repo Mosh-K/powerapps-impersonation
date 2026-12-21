@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+- Apply impersonation to every request type in the tab, not just XHR/fetch. Dataverse API URLs opened directly in the address bar are now evaluated as the impersonated user.
+
 ## [1.1.0] — 2026-05-17
 
 ### Added

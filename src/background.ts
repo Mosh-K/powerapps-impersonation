@@ -211,7 +211,7 @@ async function applyImpersonation(tabId: number, user: User) {
       condition: {
         urlFilter: '||dynamics.com/api/data/v',
         tabIds: [tabId],
-        resourceTypes: [chrome.declarativeNetRequest.ResourceType.XMLHTTPREQUEST, chrome.declarativeNetRequest.ResourceType.OTHER],
+        resourceTypes: Object.values(chrome.declarativeNetRequest.ResourceType),
       },
     }],
   }) as unknown as Promise<void>)
