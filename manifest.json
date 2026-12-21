@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "PowerApps Impersonation",
   "version": "1.1.1",
-  "description": "Impersonate Dataverse users in PowerApps and Dynamics",
+  "description": "Impersonate Dataverse users in canvas apps and model-driven apps",
   "permissions": [
     "webRequest",
     "declarativeNetRequestWithHostAccess",
