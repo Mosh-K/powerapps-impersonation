@@ -4,6 +4,7 @@
 
 ### Fixed
 - Apply impersonation to every request type in the tab, not just XHR/fetch. Dataverse API URLs opened directly in the address bar are now evaluated as the impersonated user.
+- New tabs inherit impersonation only when they open on the same host as the source tab. Previously a link to another site or another Dynamics org inherited it too.
 
 ## [1.1.0] — 2026-05-17
 

@@ -66,7 +66,7 @@ chrome.tabs.onCreated.addListener(async (tab) => {
     unauthenticated: opener.unauthenticated,
     currentUser: opener.currentUser,
     impersonated: opener.impersonated,
-    lastTopFrameHost: null,
+    lastTopFrameHost: opener.lastTopFrameHost,
   })
   await applyImpersonation(tab.id, opener.impersonated)
 })
